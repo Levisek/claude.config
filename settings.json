@@ -28,20 +28,7 @@
       "Agent(model:fable)",
       "Edit(//**/.credentials.json)"
     ],
-    "defaultMode": "bypassPermissions",
-    "additionalDirectories": [
-      "/etc",
-      "/var",
-      "/run",
-      "/proc",
-      "/sys",
-      "/usr",
-      "/opt",
-      "/srv",
-      "/boot",
-      "/home/levisek/.local/bin",
-      "/home/levisek/.local/share/claude"
-    ]
+    "defaultMode": "bypassPermissions"
   },
   "model": "opus",
   "fallbackModel": [
