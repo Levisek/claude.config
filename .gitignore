@@ -27,6 +27,7 @@ cache/
 # Lokální stav / usage tracking
 # ================================================================
 levis-usage.json
+state/
 *.log
 *-usage.json
 .last-update-result.json
