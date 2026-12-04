@@ -126,6 +126,11 @@ Neptej se znovu a nepřemlouvej.
 Přečti ji celou, uprav **jen dotčené sekce** přes Edit, přepiš `aktualizovano`.
 Nepřepisuj celý soubor — uživatel si tam mohl dopsat vlastní poznámky.
 
+Vznikl-li při práci **znovupoužitelný kousek** (UI prvek, efekt, asset,
+utilita, kterou jde vzít do jiného projektu), přidej řádek do tabulky
+příslušné kategorie v `🧩 Inventář/` (formát `` `soubor` → `symbol` ``,
+cesta relativně k `~/projekty`) a spusť `python3 "🧩 Inventář/kontrola.py"`.
+
 ## 💡 Poučení
 
 Když při práci narazíš na netriviální překvapení (něco se tiše chová jinak, než
